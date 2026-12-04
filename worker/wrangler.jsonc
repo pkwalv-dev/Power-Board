@@ -14,7 +14,7 @@
       "binding": "DB",
       "database_name": "power-board",
       // Paste the database_id printed by:  npx wrangler d1 create power-board
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "bbd0196c-2324-4b4a-a7e5-b60de5d81a77",
       "migrations_dir": "migrations"
     }
   ],
@@ -28,7 +28,7 @@
           "binding": "DB",
           "database_name": "power-board-m8",
           // Paste the database_id printed by:  npx wrangler d1 create power-board-m8
-          "database_id": "00000000-0000-0000-0000-000000000000",
+          "database_id": "e43e3767-c2fe-4d87-82ad-ead3032d8baa",
           "migrations_dir": "migrations"
         }
       ]
